@@ -1,0 +1,2 @@
+# Sample Python fixture for the CI Python workflow.
+# Runtime dependencies go here. CI installs ruff and pytest separately.
